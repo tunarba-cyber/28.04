@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pc\\source\\repos\\Task0000\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|c:\\users\\pc\\source\\repos\\task0000\\task0000\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|solutionrelative:task0000\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|c:\\users\\pc\\source\\repos\\task0000\\task0000\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|solutionrelative:task0000\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|c:\\users\\pc\\source\\repos\\task0000\\task0000\\apple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|solutionrelative:task0000\\apple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|c:\\users\\pc\\source\\repos\\task0000\\task0000\\orange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|solutionrelative:task0000\\orange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|c:\\users\\pc\\source\\repos\\task0000\\task0000\\pineapple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799112CC-6612-84C3-D4DD-13203B060A3A}|Task0000\\Task0000.csproj|solutionrelative:task0000\\pineapple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Orange.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Orange.cs",
+              "RelativeDocumentMoniker": "Task0000\\Orange.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Orange.cs",
+              "RelativeToolTip": "Task0000\\Orange.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T19:59:42.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pineapple.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Pineapple.cs",
+              "RelativeDocumentMoniker": "Task0000\\Pineapple.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Pineapple.cs",
+              "RelativeToolTip": "Task0000\\Pineapple.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T19:59:11.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Apple.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Apple.cs",
+              "RelativeDocumentMoniker": "Task0000\\Apple.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Apple.cs",
+              "RelativeToolTip": "Task0000\\Apple.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T19:56:05.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Fruit.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Fruit.cs",
+              "RelativeDocumentMoniker": "Task0000\\Fruit.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Fruit.cs",
+              "RelativeToolTip": "Task0000\\Fruit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T18:35:31.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Program.cs",
+              "RelativeDocumentMoniker": "Task0000\\Program.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Task0000\\Task0000\\Program.cs",
+              "RelativeToolTip": "Task0000\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T18:34:14.7Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
